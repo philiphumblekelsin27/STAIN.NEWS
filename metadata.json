@@ -1,0 +1,7 @@
+{
+  "name": "STAIN NEWS | Sovereign Intelligence",
+  "description": "An autonomous, self-healing intelligence network. Web10 Sovereign Agent Deployment.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

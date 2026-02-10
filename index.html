@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
+    <title>STAIN NEWS | Live Investigative Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --paper-white: #F9F9F9;
+        --ink-black: #1A1A1A;
+        --oxblood: #7B0000;
+        --border-gray: #E5E5E5;
+      }
+      * {
+        -webkit-tap-highlight-color: transparent;
+      }
+      body {
+        background-color: var(--paper-white);
+        color: var(--ink-black);
+        margin: 0;
+        overflow-x: hidden;
+        font-family: 'Inter', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      .font-serif { font-family: 'Playfair Display', serif; }
+      .font-sans { font-family: 'Inter', sans-serif; }
+      
+      h1, h2, h3, h4 {
+        font-family: 'Playfair Display', serif;
+        letter-spacing: -0.02em;
+      }
+
+      .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+      }
+      .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      ::-webkit-scrollbar { width: 4px; }
+      ::-webkit-scrollbar-track { background: var(--paper-white); }
+      ::-webkit-scrollbar-thumb { background: #DDD; border-radius: 10px; }
+      ::-webkit-scrollbar-thumb:hover { background: var(--ink-black); }
+
+      /* Transitions */
+      .transition-all {
+        transition-property: all;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        transition-duration: 300ms;
+      }
+      
+      @media print {
+        .no-print { display: none !important; }
+        body { background: white; color: black; }
+        main { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+      }
+
+      /* Image Overlay for News styling */
+      .news-image-overlay {
+        background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.8) 100%);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
